@@ -8,21 +8,27 @@ public class Main {
         weight[0] = 1;
         weight[1] = 2;
         weight[2] = 3;
-        System.out.println(Arrays.toString(weight));
+
 
 //task 1.2
         double[] wallou = new double[10];
         wallou[0] = 1.57;
         wallou[1] = 7.654;
         wallou[2] = 9.986;
-        System.out.println(Arrays.toString(wallou));
+
 //task 1.3
         String[] words = {"sub", "kernel", "weAre"};
-        System.out.println(Arrays.toString(words));
+
 //task 2
         int[] pillon = new int[] {3214, 1235, 5685};
+        //1.1
+        System.out.println(Arrays.toString(weight));
+        //1.2
+        System.out.println(Arrays.toString(words));
+        //1.3
+        System.out.println(Arrays.toString(wallou));
+        //2
         System.out.println(Arrays.toString(pillon));
-
 //task 3
         // Для массива weight
         for (int i = weight.length - 1; i >= 0; i--) {
